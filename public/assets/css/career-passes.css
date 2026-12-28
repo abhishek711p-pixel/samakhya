@@ -1,0 +1,69 @@
+#tools .pass-experience { margin: 2.5rem 0; }
+#tools .pass-stage { display:grid; gap:1rem; }
+#tools .pass-card { box-sizing:border-box; padding:1.5rem; background:#f6f2df; color:#163c2a; border-radius:18px; position:relative; overflow:hidden; }
+#tools .pass-top, #tools .pass-bottom { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+#tools .pass-top { font:700 10px/1.4 inherit; font-size:10px; font-weight:700; letter-spacing:.12em; color:#24613e; padding-bottom:15px; border-bottom:1px dashed #8aaf90; }
+#tools .pass-icon { display:grid; place-items:center; width:46px; height:46px; background:#c4e9cf; color:#08793e; border-radius:12px; margin:18px 0 12px; }
+#tools .pass-icon svg { width:25px; height:25px; }
+#tools .pass-card h3 { font-size:clamp(22px,2.1vw,32px); line-height:1.15; letter-spacing:-.045em; margin:0 0 10px; color:#173e2c; }
+#tools .pass-card p { font-size:14px; line-height:1.55; color:#355443; margin:0 0 8px; }
+#tools .pass-bottom { margin-top:auto; padding-top:14px; border-top:1px dashed #8aaf90; }
+#tools .pass-bottom a { color:#075e31; font-size:14px; font-weight:700; text-decoration:underline; text-underline-offset:3px; }
+#tools .pass-barcode { width:52px; height:22px; flex-shrink:0; background:repeating-linear-gradient(90deg,#27603c 0 2px,transparent 2px 4px,#27603c 4px 5px,transparent 5px 8px); opacity:.65; }
+#tools .pass-experience.is-ready .pass-stage { display:block; position:relative; height:390px; overflow:hidden; isolation:isolate; }
+#tools .is-ready .pass-card { position:absolute; top:12px; left:50%; width:min(420px,56%); height:360px; display:flex; flex-direction:column; transform-origin:center center; transition:transform .55s cubic-bezier(.2,.75,.22,1),opacity .4s,box-shadow .4s; box-shadow:0 12px 28px #17462a20; }
+#tools .is-ready .pass-card[data-position="0"] { transform:translateX(-50%); z-index:4; background:#f6f2df; }
+#tools .is-ready .pass-card[data-position="-1"] { transform:translateX(-103%) translateY(18px) rotate(-7deg) scale(.88); z-index:3; background:#c5e9cf; cursor:pointer; }
+#tools .is-ready .pass-card[data-position="1"] { transform:translateX(3%) translateY(18px) rotate(7deg) scale(.88); z-index:3; background:#c5e9cf; cursor:pointer; }
+#tools .is-ready .pass-card[data-position="-2"] { transform:translateX(-145%) translateY(36px) rotate(-12deg) scale(.77); z-index:2; background:#a2d9b4; cursor:pointer; }
+#tools .is-ready .pass-card[data-position="2"] { transform:translateX(45%) translateY(36px) rotate(12deg) scale(.77); z-index:2; background:#a2d9b4; cursor:pointer; }
+#tools .is-ready .pass-card[data-position="3"] { transform:translateX(-50%) scale(.65); opacity:0; pointer-events:none; z-index:1; }
+#tools .pass-controls:not([hidden]) { display:flex; justify-content:center; align-items:center; gap:18px; margin-top:12px; }
+#tools .pass-controls button { width:42px; height:42px; border:0; border-radius:50%; background:#087b40; color:white; font-size:22px; cursor:pointer; transition:transform .2s,background .2s; }
+#tools .pass-controls button:hover { transform:scale(1.09); background:#075e31; }
+#tools .pass-count { font-size:13px; font-weight:700; letter-spacing:.12em; color:#24613e; }
+#tools .pass-card :focus-visible, #tools .pass-controls button:focus-visible { outline:3px solid #087b40; outline-offset:3px; }
+@media(max-width:600px) {
+ #tools .is-ready .pass-card { width:76%; height:380px; padding:1rem; }
+ #tools .pass-experience.is-ready .pass-stage { height:406px; }
+ #tools .is-ready .pass-card[data-position="-1"] { transform:translateX(-88%) translateY(15px) rotate(-6deg) scale(.86); }
+ #tools .is-ready .pass-card[data-position="1"] { transform:translateX(-12%) translateY(15px) rotate(6deg) scale(.86); }
+ #tools .is-ready .pass-card[data-position="-2"], #tools .is-ready .pass-card[data-position="2"] { opacity:0; pointer-events:none; }
+}
+@media(prefers-reduced-motion:reduce) { #tools .pass-card, #tools .pass-controls button { transition:none !important; } }
+/* Compact type and motion for the career tools explorer */
+#tools #ft-title { font-size:clamp(29px,3.25vw,48px); line-height:1.16; letter-spacing:-.045em; max-width:29ch; }
+#tools #ft-title + p { font-size:clamp(15px,1.15vw,17px); line-height:1.6; max-width:76ch; }
+#tools .pass-experience { margin:1.75rem 0 2rem; }
+#tools .pass-card h3 { font-size:clamp(19px,1.65vw,25px); line-height:1.2; letter-spacing:-.035em; }
+#tools .pass-card p { font-size:14px; line-height:1.45; margin:0 0 9px; }
+#tools .is-ready .pass-card { padding:20px 24px; height:330px; width:min(405px,53%); transition:transform .62s cubic-bezier(.18,.8,.25,1),opacity .4s,box-shadow .4s,background-color .4s; }
+#tools .pass-experience.is-ready .pass-stage { height:358px; perspective:1100px; }
+#tools .pass-icon { width:38px; height:38px; border-radius:10px; margin:12px 0 10px; }
+#tools .pass-top { padding-bottom:10px; }
+#tools .pass-bottom { padding-top:10px; }
+#tools .is-ready .pass-card[data-position="0"] { box-shadow:0 18px 36px -15px #12593155; }
+#tools .is-ready .pass-card[data-position="-1"] { transform:translateX(-104%) translateY(15px) rotateY(9deg) rotate(-6deg) scale(.88); }
+#tools .is-ready .pass-card[data-position="1"] { transform:translateX(4%) translateY(15px) rotateY(-9deg) rotate(6deg) scale(.88); }
+#tools .pass-card.is-entering[data-position="0"] > :not(.pass-top) { animation:pass-content-in .46s both cubic-bezier(.2,.75,.2,1); }
+#tools .pass-card.is-entering[data-position="0"] h3 { animation-delay:45ms; }
+#tools .pass-card.is-entering[data-position="0"] p { animation-delay:85ms; }
+#tools .pass-card.is-entering[data-position="0"] .pass-bottom { animation-delay:120ms; }
+@keyframes pass-content-in { from { opacity:0; transform:translateX(var(--enter-x,12px)); } to { opacity:1; transform:translateX(0); } }
+#tools .pass-dots { display:flex; align-items:center; gap:5px; }
+#tools .pass-controls .pass-dot { width:9px; height:9px; padding:0; border-radius:10px; background:#8bbf9b; transition:width .3s,background .3s; }
+#tools .pass-controls .pass-dot[aria-current="true"] { width:24px; background:#087b40; }
+#tools .pass-controls { flex-wrap:wrap; }
+@media(max-width:600px) {
+ #tools .is-ready .pass-card { width:78%; height:365px; padding:15px; }
+ #tools .pass-experience.is-ready .pass-stage { height:390px; }
+ #tools .pass-card h3 { font-size:19px; }
+ #tools .pass-card p { font-size:13px; }
+}
+@media(prefers-reduced-motion:reduce) { #tools .pass-card.is-entering > * { animation:none !important; } }
+/* Card movement is controlled by the carousel animation, including interruptions. */
+#tools .is-ready .pass-card { transition:box-shadow .25s, background-color .25s; }
+#tools .is-ready .pass-card[data-position="0"] { cursor:auto; }
+#tools .is-ready .pass-card:not([data-position="0"]) { user-select:none; }
+#tools .pass-controls .pass-dot { position:relative; }
+#tools .pass-controls .pass-dot::after { content:""; position:absolute; inset:-8px -2px; }

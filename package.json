@@ -1,0 +1,17 @@
+{
+  "name": "samkhya-studio",
+  "version": "7.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "build": "node build.mjs",
+    "preview": "node server.mjs --preview"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "motion": "^15.0.3"
+  }
+}

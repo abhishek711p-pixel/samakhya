@@ -1,0 +1,40 @@
+.site-header{
+ background:linear-gradient(110deg,rgba(228,246,234,.91),rgba(246,246,218,.91))!important;
+ border-bottom:1px solid rgba(102,155,116,.18)!important;
+ backdrop-filter:blur(18px) saturate(1.12);
+ -webkit-backdrop-filter:blur(18px) saturate(1.12);
+ transition:transform .28s cubic-bezier(.22,1,.36,1),background .3s;
+ will-change:transform
+}
+html.header-garden .site-header{
+ background:linear-gradient(110deg,rgba(243,232,213,.95),rgba(234,239,215,.93))!important
+}
+html.header-hidden .site-header:not(:focus-within){
+ transform:translateY(calc(-100% - 2px))
+}
+html.header-hidden .cascade-sticky{top:0;height:100svh}
+.site-header .navigation>a:not(.button){color:#254737}
+.site-header .navigation>a:not(.button):hover{color:#08743a}
+.site-header .status-pill{background:#e4f2e5b3}
+@media(prefers-reduced-motion:reduce){.site-header{transition:none}}
+
+/* Scroll and swipe galleries keep their counters and direct links. */
+.cascade-controls,
+.jobs-controls button,
+.category-reel-controls button,
+#tools .pass-controls [data-prev],
+#tools .pass-controls [data-next] {
+ display:none!important;
+}
+
+/* Page sections flow into the shared background without divider rules. */
+main section,
+main .paths-chapter,
+main .section.tinted,
+main .section.shell.chapter,
+.source-page .source-section,
+.source-page section,
+.source-end {
+ border-top:0!important;
+ border-bottom:0!important;
+}

@@ -1,0 +1,25 @@
+#fresher-title + .source-grid > .source-card {
+  transition:translate .22s ease, box-shadow .22s ease;
+}
+#fresher-title + .source-grid > .source-card > span:first-child > span,
+#process + .source-card .journey-list li > span > span {
+  display:grid; place-items:center; width:44px; height:44px;
+  border-radius:13px; background:#dff2e5; color:#08743a;
+}
+#fresher-title + .source-grid > .source-card > span:first-child,
+#process + .source-card .journey-list li > span {
+  display:flex; align-items:center; gap:9px; margin-bottom:12px;
+}
+#fresher-title + .source-grid > .source-card > span:first-child svg,
+#process + .source-card .journey-list li > span svg {
+  width:24px; height:24px; overflow:visible;
+}
+#process + .source-card .journey-list li > span b { font-size:14px; color:#08743a; }
+@media(hover:hover) and (prefers-reduced-motion:no-preference) {
+  #fresher-title + .source-grid > .source-card:hover {
+    translate:0 -4px; box-shadow:0 16px 30px -20px #236b42a0;
+  }
+}
+@media(prefers-reduced-motion:reduce) {
+  #fresher-title + .source-grid > .source-card { transition:none; }
+}

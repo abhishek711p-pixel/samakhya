@@ -1,0 +1,36 @@
+#categories:has(.category-reel) .show-heading { display:flex; flex-direction:column; align-items:center; text-align:center; gap:12px; margin-bottom:24px; }
+#categories:has(.category-reel) .show-heading h2 { font-size:clamp(30px,3.4vw,50px); line-height:1.15; }
+#categories:has(.category-reel) .show-heading p:not(:first-child) { margin-inline:auto; font-size:16px; }
+#categories:has(.category-reel) .show-heading .source-action { padding:7px 13px; font-size:13px; }
+#categories .category-reel { --panel-width:clamp(165px,22vw,275px); --gap:clamp(130px,19vw,242px); }
+#categories .category-track { height:350px; position:relative; overflow:hidden; isolation:isolate; perspective:1100px; background:radial-gradient(ellipse at 50% 90%,#b5dec366,transparent 60%); border-radius:24px; touch-action:pan-y; }
+#categories .category-panel { position:absolute; top:22px; left:50%; width:var(--panel-width); height:290px; padding:15px; display:flex; flex-direction:column; align-items:center; justify-content:space-between; border:0; border-radius:18px; background:linear-gradient(150deg,var(--panel-light),var(--panel-mid)); color:var(--panel-dark); box-shadow:0 15px 25px -17px #183c2b77; cursor:pointer; transform-origin:center center; transform:translateX(-50%) translateX(calc(var(--slot) * var(--gap))) translateY(calc(var(--depth) * 9px)) rotateY(var(--turn)) scale(calc(1 - var(--depth) * .045)); opacity:1; transition:transform .72s cubic-bezier(.2,.75,.2,1),opacity .35s,box-shadow .35s; }
+#categories .category-panel[data-visible="false"] { opacity:0; pointer-events:none; }
+#categories .category-panel[data-active="true"] { box-shadow:0 20px 30px -16px #173e2c66; }
+#categories .category-panel:focus-visible, #categories .category-reel-controls button:focus-visible { outline:3px solid #08653c; outline-offset:3px; }
+#categories .category-panel-number { font-size:10px; font-weight:700; letter-spacing:.14em; align-self:flex-start; opacity:.8; }
+#categories .category-art { width:90%; height:195px; color:inherit; }
+#categories .category-panel-title { font-size:17px; line-height:1.2; font-weight:700; text-align:center; min-height:40px; display:grid; place-items:center; }
+#categories .category-reel-controls { display:flex; align-items:center; justify-content:center; gap:16px; margin:8px 0 20px; }
+#categories .category-reel-controls button { border:0; border-radius:50%; background:#087b40; color:white; width:38px; height:38px; font-size:20px; cursor:pointer; transition:transform .2s; }
+#categories .category-reel-controls button:hover { transform:scale(1.08); }
+#categories .category-count { font-size:12px; font-weight:700; letter-spacing:.12em; color:#24613e; }
+#categories .category-detail { display:flex; align-items:center; justify-content:space-between; gap:18px; max-width:760px; margin:0 auto 24px; padding:18px 22px; border-radius:16px; background:#f6faf2d9; }
+#categories .category-detail-label { font-size:10px; letter-spacing:.13em; font-weight:700; color:#08743a; }
+#categories .category-detail h3 { font-size:23px; margin:3px 0; }
+#categories .category-detail p { font-size:15px; line-height:1.5; margin:0; }
+#categories .category-detail-link { white-space:nowrap; font-size:14px; font-weight:700; text-decoration:none; }
+#categories .category-detail-link:hover { text-decoration:underline; }
+@media(max-width:600px) {
+ #categories .category-reel { --panel-width:185px; --gap:135px; }
+ #categories .category-track { height:300px; }
+ #categories .category-panel { height:240px; top:16px; padding:12px; }
+ #categories .category-art { height:150px; }
+ #categories .category-panel-title { font-size:15px; }
+ #categories .category-detail { align-items:flex-start; flex-direction:column; }
+}
+@media(prefers-reduced-motion:reduce) { #categories .category-panel, #categories .category-reel-controls button { transition:none; } }
+#categories .category-reel-controls button:disabled { opacity:.45; cursor:default; transform:none; }
+#categories .category-panel { transition:box-shadow .18s ease, background-color .18s ease; }
+#categories .category-panel[data-active="true"] { box-shadow:0 20px 30px -16px #173e2c66; }
+@media(prefers-reduced-motion:reduce) { #categories .category-panel { transition:none; } }

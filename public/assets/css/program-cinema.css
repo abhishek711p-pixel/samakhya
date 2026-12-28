@@ -1,0 +1,39 @@
+
+.program-cinema{position:relative;isolation:isolate;display:grid;grid-template-columns: .8fr 1.2fr;align-items:center;min-height:510px;overflow:hidden;border-radius:26px;background:radial-gradient(ellipse at 13% 20%,#c7efd9 0,transparent 53%),linear-gradient(115deg,#e1f5e8,#f8f4cd);margin:0 0 60px;padding:clamp(24px,4vw,64px);gap:12px}
+.program-cinema .cinema-intro{position:relative;z-index:2;max-width:460px}
+.program-cinema .cinema-kicker{font-size:12px;font-weight:700;letter-spacing:.18em;color:#087a3d;margin:0 0 20px}
+.program-cinema h2{font-size:clamp(38px,5vw,76px);letter-spacing:-.055em;line-height:1.04;color:#20392b;margin:0 0 20px}
+.program-cinema .cinema-intro>p:not(.cinema-kicker){color:#385547;font-size:clamp(16px,1.5vw,22px);line-height:1.5;max-width:340px;margin:0 0 24px}
+.program-cinema .cinema-cta{display:inline-flex;gap:14px;align-items:center;background:#008c43;color:white;border-radius:13px;padding:12px 20px;text-decoration:none;font-weight:600}
+.program-cinema .cinema-stage{position:relative;min-width:0;aspect-ratio:1.15;display:block;perspective:1000px}
+.program-cinema .cinema-ribbon{position:absolute;inset:-9% -19%;width:138%;height:118%;max-width:none;object-fit:contain;pointer-events:none;transform:translate3d(var(--ribbon-x,0px),var(--ribbon-y,0px),0);will-change:transform;filter:drop-shadow(0 18px 16px #167c3923)}
+.program-cinema .cinema-plaque{position:absolute;z-index:1;display:flex;align-items:center;gap:10px;max-width:82%;width:330px;padding:12px 14px;border-radius:15px;background:linear-gradient(135deg,#f6fff2ed,#d9f0d6eb);color:#21452f;text-decoration:none;box-shadow:0 10px 25px #347b4028,inset 0 1px 0 #fff;transform:translate3d(var(--plaque-x,0px),var(--plaque-y,0px),0) rotate(var(--angle,0deg));transition:box-shadow .2s,background .2s}
+.program-cinema .cinema-plaque:hover,.program-cinema .cinema-plaque:focus-visible{background:#f1ffed;box-shadow:0 13px 28px #176e423b}
+.program-cinema .cinema-plaque strong,.program-cinema .cinema-plaque small{display:block}
+.program-cinema .cinema-plaque strong{font-size:clamp(14px,1.25vw,19px);line-height:1.3}
+.program-cinema .cinema-plaque small{font-size:clamp(11px,.9vw,14px);line-height:1.4;margin-top:3px;color:#365842}
+.program-cinema .cinema-index{font-size:11px;font-weight:700;color:#087c3d;background:#bce9c7;border-radius:50%;width:30px;height:30px;flex:none;display:grid;place-items:center}
+.program-cinema .cinema-plaque-1{top:13%;right:1%;--angle:-2deg}
+.program-cinema .cinema-plaque-2{top:43%;left:0;--angle:1.5deg}
+.program-cinema .cinema-plaque-3{top:73%;right:2%;--angle:-1deg}
+.program-cinema a:focus-visible{outline:3px solid #087a3d;outline-offset:4px}
+@media(max-width:780px){.program-cinema{grid-template-columns:1fr;min-height:0;padding:24px;gap:12px}.program-cinema .cinema-stage{aspect-ratio:1.1;max-width:520px;width:100%;margin:auto}.program-cinema .cinema-plaque{padding:8px 10px;gap:6px}.program-cinema .cinema-index{width:23px;height:23px}.program-cinema h2 br{display:none}}
+@media(prefers-reduced-motion:reduce){.program-cinema *{transition:none!important;will-change:auto!important}}
+.show-body .program-cinema a.cinema-cta,.show-body .program-cinema a.cinema-cta:hover{color:#fff}
+
+/* The sculpture and labels stay fixed in the page composition. */
+.program-cinema{border:0;border-radius:0;background:transparent}
+.program-cinema .cinema-ribbon{transform:none;will-change:auto}
+.program-cinema .cinema-plaque{transform:rotate(var(--angle,0deg));border:0}
+.program-cinema .cinema-index{background:transparent;width:34px;height:34px;color:#078344}
+.program-cinema .cinema-index svg{width:100%;height:100%}
+/* Warm ivory, sage and forest green from the Career Tools palette. */
+.show-8 .program-cinema .cinema-plaque{background:linear-gradient(125deg,#f6f2dfef,#d0e9d5f2);color:#173e2c;box-shadow:0 10px 24px #255c3524,inset 0 1px 0 #fff9}
+.show-8 .program-cinema .cinema-plaque strong{color:#17633a}
+.show-8 .program-cinema .cinema-plaque small{color:#355443}
+.show-8 .program-cinema .cinema-index{color:#087b40}
+.show-8 .program-cinema .cinema-kicker{color:#24613e}
+.show-8 .program-cinema h2{color:#173e2c}
+.show-8 .program-cinema .cinema-intro>p:not(.cinema-kicker){color:#355443}
+.show-8 .program-cinema a.cinema-cta{background:#087b40}
+.show-8 .program-cinema .cinema-plaque:hover,.show-8 .program-cinema .cinema-plaque:focus-visible{background:#f6f2df}

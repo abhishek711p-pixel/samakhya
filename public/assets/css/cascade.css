@@ -1,0 +1,104 @@
+/* Scroll-linked featured deck */
+.cascade-section{
+ position:relative;z-index:1;height:420vh;border-top:1px solid #bedcc7;
+ scroll-margin-top:70px;
+}
+.cascade-sticky{
+ position:sticky;top:var(--cascade-header,69px);
+ height:calc(100svh - var(--cascade-header,69px));
+ min-height:380px;display:flex;align-items:center;overflow:hidden;
+}
+.cascade-layout{
+ display:grid;grid-template-columns:minmax(0, .88fr) minmax(0,1.12fr);
+ align-items:center;gap:clamp(20px,4vw,70px);height:100%;
+}
+.cascade-copy{position:relative;z-index:2;max-width:560px}
+.cascade-copy h2{
+ font-size:clamp(2.8rem,5.7vw,6.2rem);line-height:1.03;letter-spacing:-.065em;
+ font-weight:600;color:#26372c;margin:10px 0 clamp(24px,5vh,60px);
+}
+.cascade-copy h2 em{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;color:#08743a}
+.cascade-kicker{color:#08743a;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.cascade-current h3{font-size:clamp(1.35rem,2.45vw,2.6rem);line-height:1.16;letter-spacing:-.045em;color:#26372c;margin:10px 0}
+.cascade-description{font-size:clamp(.93rem,1.2vw,1.1rem);line-height:1.7;color:#46564b;max-width:48ch;margin:10px 0 20px}
+.cascade-controls{display:flex;align-items:center;gap:9px;margin-top:clamp(20px,4vh,44px)}
+.cascade-controls button{
+ width:40px;height:40px;border-radius:50%;border:1px solid #add4ba;background:#fff9;color:#08743a;
+ font-size:19px;cursor:pointer;transition:background .18s;
+}
+.cascade-controls button:hover:not(:disabled){background:#c9efd3}
+.cascade-controls button:disabled{opacity:.4;cursor:default}
+.cascade-controls span{font-size:12px;color:#51685a;margin-left:6px}
+.cascade-visual{position:relative;min-width:0;height:100%;display:flex;align-items:center}
+.cascade-stage{
+ position:relative;width:calc(100% - 65px);height:min(90%,650px);
+ perspective:1050px;perspective-origin:50% 48%;overflow:hidden;
+}
+.cascade-world{position:absolute;inset:0;transform-style:preserve-3d}
+.cascade-card{
+ position:absolute;top:50%;left:50%;width:min(65%,350px);aspect-ratio:1 / 1.12;
+ border-radius:clamp(14px,2vw,25px);overflow:hidden;background:#254635;
+ box-shadow:0 16px 30px #17352640;backface-visibility:hidden;
+ transform-origin:center center;will-change:transform;pointer-events:none;
+}
+.cascade-card img,.cascade-card-shade{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cascade-card-shade{background:linear-gradient(180deg,#10231836 0%,transparent 38%,#081c13a8 100%)}
+.cascade-card-number{
+ position:absolute;left:7%;top:6%;font-size:10px;letter-spacing:.1em;font-weight:600;color:white;
+ background:#14251b66;padding:4px 8px;border:1px solid #ffffff40;border-radius:20px;
+}
+.cascade-card-label{position:absolute;bottom:8%;left:8%;right:8%;color:white;text-shadow:0 1px 8px #10231880}
+.cascade-card-label small{display:block;font-size:9px;font-weight:600;letter-spacing:.13em;margin-bottom:6px}
+.cascade-card-label strong{display:block;font-size:clamp(1.15rem,2vw,2rem);line-height:1.08;letter-spacing:-.04em}
+.cascade-rail{width:60px;display:flex;flex-direction:column;align-items:center;gap:10px;flex-shrink:0}
+.cascade-count{white-space:nowrap;color:#284735}
+.cascade-count b{font-size:clamp(1.4rem,2.4vw,2.5rem);letter-spacing:-.07em;line-height:1}
+.cascade-count span{font-size:10px;color:#617467}
+.cascade-track{position:relative;height:clamp(100px,29vh,260px);width:2px;background:#bdd8c5;display:flex;flex-direction:column;justify-content:space-between;align-items:center}
+.cascade-track i{position:absolute;top:0;left:0;width:2px;height:0;background:#00a94f;pointer-events:none}
+.cascade-track button{
+ position:relative;width:16px;height:16px;margin-left:-7px;border:0;background:transparent;cursor:pointer;padding:0;
+}
+.cascade-track button::after{
+ content:'';position:absolute;left:6px;top:6px;width:4px;height:4px;border-radius:50%;background:#79a88a;
+}
+.cascade-track button[aria-current=step]::after{background:#00a94f;box-shadow:0 0 0 4px #00b05030;width:8px;height:8px;left:4px;top:4px}
+.cascade-rail-label{writing-mode:vertical-rl;text-transform:uppercase;letter-spacing:.12em;font-size:9px;font-weight:600;color:#496453;text-align:center;max-height:120px}
+.cascade-section:not(.cascade-ready),.cascade-section.cascade-manual{height:auto}
+.cascade-section:not(.cascade-ready) .cascade-sticky,.cascade-manual .cascade-sticky{position:relative;top:auto;height:auto;min-height:560px;padding:36px 0}
+.cascade-section:not(.cascade-ready) .cascade-card,.cascade-manual .cascade-card{display:none}
+.cascade-section:not(.cascade-ready) .cascade-card:first-child,.cascade-manual .cascade-card[style*="translate"]{display:block}
+.cascade-manual .cascade-card{display:none!important}
+.cascade-manual .cascade-card.is-current{display:block!important;transform:translate(-50%,-50%)!important;opacity:1!important}
+.cascade-manual .cascade-stage{height:440px}
+@media(max-width:760px){
+ .cascade-section{height:330vh}
+ .cascade-sticky{min-height:0}
+ .cascade-layout{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);gap:0;padding:16px 0}
+ .cascade-copy h2{font-size:clamp(2rem,8vw,3.3rem);margin:4px 0 10px}
+ .cascade-current h3{font-size:1.25rem;margin:4px 0}
+ .cascade-description{font-size:.85rem;line-height:1.45;margin:5px 0 10px}
+ .cascade-kicker,.cascade-copy .show-kicker{font-size:10px}
+ .cascade-controls{margin-top:8px}
+ .cascade-controls button{width:32px;height:32px}
+ .cascade-visual{min-height:0}
+ .cascade-stage{height:100%;width:calc(100% - 44px)}
+ .cascade-card{width:min(62%,220px)}
+ .cascade-rail{width:44px;gap:6px}
+ .cascade-rail-label{font-size:8px;max-height:70px}
+ .cascade-track{height:clamp(55px,14vh,120px)}
+ .cascade-manual .cascade-sticky{min-height:0}
+ .cascade-manual .cascade-stage{height:300px}
+}
+@media(max-height:570px) and (min-width:761px){
+ .cascade-copy h2{font-size:3rem;margin-bottom:14px}
+ .cascade-description{margin:5px 0 10px}
+ .cascade-controls{margin-top:10px}
+ .cascade-card{width:min(52%,230px)}
+}
+@media(prefers-reduced-motion:reduce){.cascade-card{will-change:auto}.cascade-controls button{transition:none}}
+@media(max-width:760px){.cascade-rail-label{display:none}}
+/* Leave breathing room around the animated deck at section boundaries. */
+.cascade-stage{overflow:visible;clip-path:inset(-10px -12px -10px -12px)}
+.cascade-sticky{overflow:clip}
+.cascade-copy .cascade-description{margin-bottom:12px}

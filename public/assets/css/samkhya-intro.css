@@ -1,0 +1,116 @@
+/* Short cinematic entrance, with a soft particle drift and light sweep. */
+#samkhya-intro-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  background: linear-gradient(120deg, #e4faf0 0%, #f3fbdf 65%, #fffbd2 100%);
+  animation: samkhya-splash 1850ms ease-in-out both;
+}
+#samkhya-intro-overlay .si-atmosphere {
+  position: absolute;
+  inset: -15%;
+  background:
+    radial-gradient(ellipse at 50% 48%, #aaf0d1bb 0%, transparent 35%),
+    radial-gradient(ellipse at 66% 60%, #00b05025 0%, transparent 45%);
+  animation: si-bloom 1700ms cubic-bezier(.2,.7,.2,1) both;
+}
+#samkhya-intro-overlay .si-particles {
+  position: absolute;
+  inset: 0;
+  left: 50%;
+  top: 50%;
+}
+#samkhya-intro-overlay .si-particles i {
+  position: absolute;
+  width: 12px;
+  height: 2px;
+  border-radius: 100%;
+  background: linear-gradient(90deg, transparent, #00b05099);
+  animation: si-drift 1500ms var(--delay) cubic-bezier(.15,.7,.2,1) both;
+}
+#samkhya-intro-overlay .si-lockup {
+  position: relative;
+  text-align: center;
+  color: #174d29;
+}
+#samkhya-intro-overlay .si-word {
+  display: flex;
+  justify-content: center;
+  font: 500 clamp(38px, 8vw, 112px)/1 "Cormorant Garamond", Georgia, serif;
+}
+#samkhya-intro-overlay .si-word span {
+  display: inline-block;
+  animation: si-letter 700ms calc(120ms + var(--i) * 65ms) cubic-bezier(.2,.75,.2,1) both;
+}
+#samkhya-intro-overlay .si-tagline {
+  margin-top: 14px;
+  font: 600 clamp(8px, 1vw, 12px)/1.5 Poppins, system-ui, sans-serif;
+  letter-spacing: .23em;
+  color: #0b7a3b;
+  animation: si-caption 700ms 500ms ease-out both;
+}
+#samkhya-intro-overlay .si-sweep {
+  height: 1px;
+  margin: 15px auto 0;
+  width: 75%;
+  overflow: hidden;
+}
+#samkhya-intro-overlay .si-sweep i {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, #00b050, transparent);
+  animation: si-line 1100ms 400ms ease-in-out both;
+}
+@keyframes samkhya-splash {
+  0%, 72% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@keyframes si-bloom {
+  from { opacity: .25; transform: scale(.75); }
+  55% { opacity: 1; }
+  to { opacity: .75; transform: scale(1.08); }
+}
+@keyframes si-drift {
+  0% { opacity: 0; transform: rotate(var(--angle)) translateX(0) scaleX(.4); }
+  30% { opacity: .75; }
+  100% { opacity: 0; transform: translate(var(--x), var(--y)) rotate(var(--angle)) scaleX(1.8); }
+}
+@keyframes si-letter {
+  from { opacity: 0; transform: translateY(12px); filter: blur(7px); }
+  to { opacity: 1; transform: translateY(0); filter: blur(0); }
+}
+@keyframes si-caption {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes si-line {
+  from { transform: translateX(-100%); }
+  to { transform: translateX(100%); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #samkhya-intro-overlay { display: none; animation: none; }
+}
+#samkhya-intro-overlay .si-orbit{
+ position:absolute;width:min(65vw,650px);aspect-ratio:1;
+ perspective:700px;transform-style:preserve-3d;
+ animation:si-orbit-enter 1700ms cubic-bezier(.22,1,.36,1) both;
+ pointer-events:none
+}
+#samkhya-intro-overlay .si-orbit i{
+ position:absolute;inset:5%;border:2px solid #51a86c70;border-radius:50%;
+ box-shadow:0 0 16px #8ecf9950,inset 0 0 9px #ffffffb0;
+ background:linear-gradient(135deg,#d6edd72e,transparent 45%,#e3d59640);
+ transform-style:preserve-3d
+}
+#samkhya-intro-overlay .si-orbit i:nth-child(1){animation:si-orbit-a 1850ms ease-in-out both}
+#samkhya-intro-overlay .si-orbit i:nth-child(2){animation:si-orbit-b 1850ms ease-in-out both}
+#samkhya-intro-overlay .si-orbit i:nth-child(3){animation:si-orbit-c 1850ms ease-in-out both}
+#samkhya-intro-overlay .si-lockup{z-index:1}
+@keyframes si-orbit-enter{from{opacity:0;scale:.7}30%{opacity:.75}75%{opacity:.55}to{opacity:0;scale:1.12}}
+@keyframes si-orbit-a{from{transform:rotateX(68deg) rotateZ(-55deg)}to{transform:rotateX(68deg) rotateZ(12deg)}}
+@keyframes si-orbit-b{from{transform:rotateY(70deg) rotateZ(45deg)}to{transform:rotateY(70deg) rotateZ(-20deg)}}
+@keyframes si-orbit-c{from{transform:rotateX(52deg) rotateY(35deg) rotateZ(70deg)}to{transform:rotateX(52deg) rotateY(35deg) rotateZ(10deg)}}

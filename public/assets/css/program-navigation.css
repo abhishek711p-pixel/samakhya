@@ -1,0 +1,24 @@
+
+@view-transition { navigation: auto; }
+::view-transition-old(root){animation:program-page-out .22s ease both}
+::view-transition-new(root){animation:program-page-in .38s cubic-bezier(.22,1,.36,1) both}
+@keyframes program-page-out{to{opacity:0}}
+@keyframes program-page-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+body.programs-directory .source-page{color:#173e2c}
+body.programs-directory .source-page main > .source-section:first-child{
+ background:radial-gradient(ellipse at 10% 10%,#c5e7ce 0,transparent 58%),linear-gradient(115deg,#e0f0da,#f6f2df);
+ border:0;border-radius:18px;padding:clamp(28px,5vw,76px);margin-bottom:24px
+}
+body.programs-directory .source-page h1,body.programs-directory .source-page h2,body.programs-directory .source-page h3{color:#173e2c}
+body.programs-directory .source-page p,body.programs-directory .source-page li{color:#355443}
+body.programs-directory .source-page .source-card,body.programs-directory .source-page article{background:#f6f2df;border-color:#c6dfcc;box-shadow:0 12px 28px -20px #255c3544}
+body.programs-directory .source-page .source-action{background:#087b40;border-color:#087b40;color:#fff!important}
+body.programs-directory .source-page .source-action:hover{background:#096536}
+body.programs-directory .source-page a:focus-visible{outline:3px solid #087b40;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){@view-transition{navigation:none}::view-transition-old(root),::view-transition-new(root){animation:none}}
+/* Shared destination palette for the complete local site. */
+body > .source-page h1,body > .source-page h2,body > .source-page h3{color:#173e2c}
+body > .source-page p,body > .source-page li{color:#355443}
+body > .source-page .source-card,body > .source-page article{background:#f6f2df;border-color:#c6dfcc}
+body > .source-page .source-action{background:#087b40;border-color:#087b40;color:#fff!important}
+body > .source-page .source-action:hover{background:#096536}
