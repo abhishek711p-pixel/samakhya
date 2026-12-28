@@ -1,3 +1,14 @@
+/* Keep the navigation attached to the viewport without leaving a scroll gap. */
+body:has(> .site-header) {
+ padding-top:var(--site-header-height, 78px);
+}
+body > .site-header {
+ position:fixed!important;
+ inset:0 0 auto!important;
+ width:100%;
+ margin:0!important;
+ z-index:100;
+}
 .site-header{
  background:linear-gradient(110deg,rgba(228,246,234,.91),rgba(246,246,218,.91))!important;
  border-bottom:1px solid rgba(102,155,116,.18)!important;

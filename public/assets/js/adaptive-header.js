@@ -1,6 +1,12 @@
 (() => {
  const header=document.querySelector('.site-header');if(!header)return;
  const root=document.documentElement;
+ function measureHeader(){
+  root.style.setProperty('--site-header-height',header.offsetHeight+'px');
+ }
+ measureHeader();
+ if('ResizeObserver' in window)new ResizeObserver(measureHeader).observe(header);
+ else addEventListener('resize',measureHeader);
  const hero=document.querySelector('main > .hero');
  function palette(){root.classList.toggle('header-garden',!!hero && hero.getBoundingClientRect().bottom>header.offsetHeight)}
  let last=Math.max(0,scrollY),direction=0,distance=0,queued=false;
