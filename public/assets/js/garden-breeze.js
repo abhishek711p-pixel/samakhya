@@ -1,7 +1,7 @@
 (() => {
  const hero=document.querySelector('main > .hero');
  const backdrop=hero?.querySelector('.garden-backdrop');
- if(!backdrop)return;
+ if(!backdrop||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
  const canvas=document.createElement('canvas');
  canvas.className='garden-breeze';
@@ -22,7 +22,7 @@
    const t=(time-started)/1000;
    ctx.clearRect(0,0,width,height);
    // Neighbouring strips share a slow travelling wave, like a light breeze.
-   const strip=6;
+   const strip=12;
    for(let y=0;y<height;y+=strip){
     const h=Math.min(strip,height-y);
     const wave=Math.sin(t*.85+y*.012)*.65+Math.sin(t*.53-y*.019)*.35;
@@ -33,12 +33,13 @@
   frame=requestAnimationFrame(draw);
  }
  function schedule(){
-  if(!frame&&ready&&visible&&!reduced.matches)frame=requestAnimationFrame(draw);
+  if(!frame&&ready&&visible&&!document.hidden&&!reduced.matches)frame=requestAnimationFrame(draw);
  }
  function rebuild(){
   if(!image.complete||!image.naturalWidth)return;
-  width=Math.max(1,Math.round(hero.clientWidth));
-  height=Math.max(1,Math.round(hero.clientHeight));
+  const resolution=Math.min(1,1100/Math.max(1,hero.clientWidth));
+  width=Math.max(1,Math.round(hero.clientWidth*resolution));
+  height=Math.max(1,Math.round(hero.clientHeight*resolution));
   // Use CSS pixels for the mask and animation to keep the work inexpensive.
   canvas.width=layer.width=width;canvas.height=layer.height=height;
   const mobile=matchMedia('(max-width:760px)').matches;
@@ -62,13 +63,17 @@
   ready=true;schedule();
  }
  image.onload=rebuild;
- image.src='/assets/garden-atrium-hero.png';
+ image.src='/assets/garden-atrium-hero.webp';
  new ResizeObserver(rebuild).observe(hero);
  if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{
   visible=entry.isIntersecting;
   if(!visible&&frame){cancelAnimationFrame(frame);frame=0}
   schedule();
  }).observe(hero);
+ document.addEventListener('visibilitychange',()=>{
+  if(document.hidden){cancelAnimationFrame(frame);frame=0}
+  else schedule();
+ });
  reduced.addEventListener('change',()=>{
   if(reduced.matches){cancelAnimationFrame(frame);frame=0;ctx.clearRect(0,0,width,height)}
   else schedule();

@@ -9,6 +9,22 @@ const pagesRoot=path.join(root,preview?'dist/pages':'pages');
 const manifest=JSON.parse(await readFile(path.join(pagesRoot,'manifest.json'),'utf8'));
 const portFlag=process.argv.indexOf('--port');
 const port=Number(process.env.PORT||(portFlag>=0?process.argv[portFlag+1]:5173));
+// Index query variants once. Ignore unrelated tracking parameters in requests.
+const variants = new Map();
+for (const [route, file] of Object.entries(manifest)) {
+ const url = new URL(route, 'http://localhost');
+ if (!url.search) continue;
+ const entries = variants.get(url.pathname) || [];
+ entries.push({params:[...url.searchParams], file});
+ variants.set(url.pathname, entries);
+}
+function resolvePage(pathname, search) {
+ const normalized = pathname.endsWith('/') ? pathname : pathname + '/';
+ const params = new URLSearchParams(search);
+ const match = variants.get(normalized)?.find(entry =>
+  entry.params.every(([key, value]) => params.get(key) === value));
+ return match?.file || manifest[normalized];
+}
 const types={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.svg':'image/svg+xml','.png':'image/png','.jpg':'image/jpeg','.jpeg':'image/jpeg','.webp':'image/webp','.avif':'image/avif','.gif':'image/gif','.woff2':'font/woff2','.json':'application/json'};
 const server=http.createServer(async(req,res)=>{
  try{
@@ -18,9 +34,7 @@ const server=http.createServer(async(req,res)=>{
   let file;
   if(pathname==='/'||pathname==='/index.html')file=path.join(preview?publicRoot:root,'index.html');
   else{
-   const key=pathname+url.search;
-   const normalized=pathname.endsWith('/')?pathname:pathname+'/';
-   const page=manifest[key]||manifest[normalized+url.search]||manifest[normalized];
+   const page=resolvePage(pathname,url.search);
    if(page)file=path.join(pagesRoot,page);
    else{
     file=path.resolve(publicRoot,'.'+pathname);

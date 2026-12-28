@@ -1,0 +1,1283 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "digital\\-marketing"
+        }
+      ],
+      "destination": "/pages/218ed8c3197015f1e2d149b7.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "accounting\\-finance"
+        }
+      ],
+      "destination": "/pages/6ed5eaadbd28eaca579a871c.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "ca\\-cma\\-cs"
+        }
+      ],
+      "destination": "/pages/5711e8b9a253676ba85ee7c0.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "banking\\-insurance"
+        }
+      ],
+      "destination": "/pages/b9b0e92ea3b28ecd03cc5ce4.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "bpo\\-customer\\-ops"
+        }
+      ],
+      "destination": "/pages/98841c546a9af8cdec4e4cb2.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "business\\-analyst"
+        }
+      ],
+      "destination": "/pages/a4e770b988bd25a4fdb23a01.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "hr\\-talent"
+        }
+      ],
+      "destination": "/pages/c2fc78813ea019412e327f9f.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "sales\\-bd"
+        }
+      ],
+      "destination": "/pages/9f671243a05e8f76bbe0124c.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "financial\\-analyst"
+        }
+      ],
+      "destination": "/pages/68cdcabd6d420ad8009afc6c.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "operations\\-supply\\-chain"
+        }
+      ],
+      "destination": "/pages/12441aeaeaa059afd23cf7ab.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "project\\-management"
+        }
+      ],
+      "destination": "/pages/cf9e1581d6a585b2a64814f5.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "full\\-stack\\-developer"
+        }
+      ],
+      "destination": "/pages/e6704422f8c223f3ec6a3a42.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "qa\\-automation"
+        }
+      ],
+      "destination": "/pages/2fe3d023274e276711ee58cb.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "data\\-analyst"
+        }
+      ],
+      "destination": "/pages/60e64608e1843f93c1f5267b.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "data\\-science\\-ml"
+        }
+      ],
+      "destination": "/pages/b4b2a68d6b1fa3521318f9e2.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "ai\\-genai\\-engineer"
+        }
+      ],
+      "destination": "/pages/af44d47c80b9e162cd8626d7.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "cloud\\-devops"
+        }
+      ],
+      "destination": "/pages/aa0df12c1b4ca7f10b0fe16a.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "cybersecurity"
+        }
+      ],
+      "destination": "/pages/92f36160f170f7cabf97b3ed.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "ui\\-ux\\-design"
+        }
+      ],
+      "destination": "/pages/2499fe4f7b304f952b3a6463.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "it\\-support"
+        }
+      ],
+      "destination": "/pages/0bdade7b44cc681dd6600429.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "sap\\-btp\\-developer"
+        }
+      ],
+      "destination": "/pages/7d1effe1d7b8f9b509552ebf.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "sap\\-consultant\\-btp"
+        }
+      ],
+      "destination": "/pages/cbcc07ea23947a145755013b.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "sap\\-finance"
+        }
+      ],
+      "destination": "/pages/9865a27bac5446d53a71a387.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "mobile\\-app\\-developer"
+        }
+      ],
+      "destination": "/pages/1d8028b26b9d689b2f07a0aa.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "database\\-administrator"
+        }
+      ],
+      "destination": "/pages/c3d699df3c0ebc52d72e12ef.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "network\\-engineer"
+        }
+      ],
+      "destination": "/pages/b2c0cc55559116cc7ee0efa2.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "technical\\-writer"
+        }
+      ],
+      "destination": "/pages/05cd7271a421b5219f63ab93.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "product\\-manager"
+        }
+      ],
+      "destination": "/pages/8926bc67884a78cd244af174.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "scrum\\-master\\-agile"
+        }
+      ],
+      "destination": "/pages/062bb1f9649fa13096089150.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "data\\-engineer"
+        }
+      ],
+      "destination": "/pages/5beee61e28e68f50115071ff.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "rpa\\-developer"
+        }
+      ],
+      "destination": "/pages/f92c1c5abb71c77ef5173c1e.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "salesforce\\-administrator"
+        }
+      ],
+      "destination": "/pages/fac5a306ac4f3c72827c898f.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "erp\\-functional\\-consultant"
+        }
+      ],
+      "destination": "/pages/67bd864a243513f7de6fb035.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "equity\\-research\\-analyst"
+        }
+      ],
+      "destination": "/pages/6eb7f394f2248668d4fb51aa.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "audit\\-assurance"
+        }
+      ],
+      "destination": "/pages/f7221f1468cc8bb67b9ad684.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "gst\\-tax\\-practitioner"
+        }
+      ],
+      "destination": "/pages/fe1f98bcdad99c009d12513a.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "wealth\\-advisor"
+        }
+      ],
+      "destination": "/pages/47148e84ef6361c62d95f67d.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "credit\\-risk\\-analyst"
+        }
+      ],
+      "destination": "/pages/3559527a38ca594cd575c450.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "management\\-consultant"
+        }
+      ],
+      "destination": "/pages/a85ff2653825d697827689bd.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "startup\\-founder"
+        }
+      ],
+      "destination": "/pages/75183a9bab2ad291a560a146.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "compliance\\-analyst"
+        }
+      ],
+      "destination": "/pages/0df19b21e6262ba1d8b579da.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "procurement\\-purchasing"
+        }
+      ],
+      "destination": "/pages/14c0f16235bd175eb3f172f8.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "hr\\-payroll\\-operations"
+        }
+      ],
+      "destination": "/pages/7f281dce6f71a96f3e2c7d35.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "learning\\-development"
+        }
+      ],
+      "destination": "/pages/62d738a6b79a2c8bc8321977.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "customer\\-success"
+        }
+      ],
+      "destination": "/pages/4ac0fecffc8870414e8022bb.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "content\\-writer"
+        }
+      ],
+      "destination": "/pages/fe62e43955209ddfddfeb5ee.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "graphic\\-designer"
+        }
+      ],
+      "destination": "/pages/6a70e7d0d953f45da946d678.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "video\\-motion\\-editor"
+        }
+      ],
+      "destination": "/pages/9c0fda838089c104df680ced.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "pr\\-communications"
+        }
+      ],
+      "destination": "/pages/fcb3ff958063fc3c8c76bd10.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "ecommerce\\-manager"
+        }
+      ],
+      "destination": "/pages/6eeec661459169ffa7283c27.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "clinical\\-research"
+        }
+      ],
+      "destination": "/pages/c41e208adcef916d654d3693.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "quality\\-control\\-lab"
+        }
+      ],
+      "destination": "/pages/2588d9c7be21899efe3ab3a8.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "mechanical\\-design\\-cad"
+        }
+      ],
+      "destination": "/pages/f578f9405f592f8f62fbfeb6.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "embedded\\-electronics"
+        }
+      ],
+      "destination": "/pages/9e25a5a01b1687fdc067d5bd.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "civil\\-site\\-engineer"
+        }
+      ],
+      "destination": "/pages/b520d5e57f1ca6d39eeca92e.html"
+    },
+    {
+      "source": "/careers/",
+      "has": [
+        {
+          "type": "query",
+          "key": "c",
+          "value": "manufacturing\\-quality"
+        }
+      ],
+      "destination": "/pages/f1d804125049f5c031fd4dd3.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "networking\\-software\\-engineer"
+        }
+      ],
+      "destination": "/pages/ad8f4cd21eca21e256a15412.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "associate\\-big\\-data\\-engineer"
+        }
+      ],
+      "destination": "/pages/7070bf1ed94cfb98fd507180.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "data\\-engineer\\-2"
+        }
+      ],
+      "destination": "/pages/6363dbd2a047ca01b8b035dc.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "associate\\-engineer\\-reliability"
+        }
+      ],
+      "destination": "/pages/c3578808a45f173f3ab678c4.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "analyst\\-trainee\\-service\\-desk"
+        }
+      ],
+      "destination": "/pages/3d587d761920d88b8b8a1292.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "it\\-product\\-support"
+        }
+      ],
+      "destination": "/pages/1a8ffcd9544edf6274c4a592.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "junior\\-service\\-desk\\-engineer"
+        }
+      ],
+      "destination": "/pages/119664afc27796d2caa8f972.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "analyst\\-trainee"
+        }
+      ],
+      "destination": "/pages/96293096a9de6fafd78c09bb.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "technical\\-enablement\\-content\\-engineer"
+        }
+      ],
+      "destination": "/pages/80d535d944d5cd82f2be0871.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "development\\-engineer"
+        }
+      ],
+      "destination": "/pages/569df73dcc14ecf0f4aca999.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "sales\\-development\\-associate"
+        }
+      ],
+      "destination": "/pages/b8b2067dfe6b7e3db31b3047.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "gen\\-ai\\-developer\\-associate"
+        }
+      ],
+      "destination": "/pages/6cecd46af9bb28e05dff139f.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "controls\\-engineer\\-i"
+        }
+      ],
+      "destination": "/pages/1303932c0f5ad9e1180ced23.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "sap\\-ewm\\-consultant"
+        }
+      ],
+      "destination": "/pages/b1b2166a95c951447552678c.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "software\\-engineer\\-4"
+        }
+      ],
+      "destination": "/pages/2d03cef474b3fa4012df99c4.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "network\\-engineer"
+        }
+      ],
+      "destination": "/pages/0c9401e0b5f409b03bc6c069.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "data\\-analyst"
+        }
+      ],
+      "destination": "/pages/586784518f5a2fb2cf761723.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "associate\\-engineer\\-2"
+        }
+      ],
+      "destination": "/pages/b393f7853dcf6ed990ae2e8a.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "trainee\\-engineer\\-analog\\-design"
+        }
+      ],
+      "destination": "/pages/b5abbff0d20910bd5ad9743b.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "software\\-testing\\-engineer"
+        }
+      ],
+      "destination": "/pages/da70133ee2c391c53d7888cd.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "graduate\\-apprentice\\-trainee"
+        }
+      ],
+      "destination": "/pages/ed8328e7e318b412b7ab6517.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "young\\-apprentice"
+        }
+      ],
+      "destination": "/pages/a23225a7a2a4d770bcf9ca62.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "graduate\\-engineer\\-trainee\\-5"
+        }
+      ],
+      "destination": "/pages/036df5cc19022b48dcd7eeb6.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "software\\-engineer\\-intern"
+        }
+      ],
+      "destination": "/pages/69d5551038f589e2f4037aaf.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "intern\\-system\\-test\\-validation"
+        }
+      ],
+      "destination": "/pages/4cfefb2062e39644b65418a1.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "software\\-engineer\\-cpd\\-winter\\-intern"
+        }
+      ],
+      "destination": "/pages/0dd327f29e4194120cc3ffd4.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "associate\\-engineer\\-systems\\-software\\-architecture"
+        }
+      ],
+      "destination": "/pages/3ed6885982808bb85eaaa3b2.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "associate\\-support\\-engineer"
+        }
+      ],
+      "destination": "/pages/5ee8e7b0f484f0c2a9d5a0db.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "apprentice"
+        }
+      ],
+      "destination": "/pages/409bd5cfe39843f9404a79d9.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "graduate\\-engineer\\-trainee\\-4"
+        }
+      ],
+      "destination": "/pages/e239194cf1bdc4fd3c72972f.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "implementation\\-analyst"
+        }
+      ],
+      "destination": "/pages/0e9c6003f166e8badbc27460.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "control\\-systems\\-engineer"
+        }
+      ],
+      "destination": "/pages/656bf9288ca20b90a24e5f28.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "software\\-engineer\\-saas\\-o365\\-2"
+        }
+      ],
+      "destination": "/pages/d47d1b0165cda90a5e0b997a.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "associate\\-quality\\-engineer\\-capgemini"
+        }
+      ],
+      "destination": "/pages/4e801b341d6f394f777f014d.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "software\\-test\\-engineer\\-trainee\\-cisco"
+        }
+      ],
+      "destination": "/pages/c03bd77d2d5e719eb6107afd.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "software\\-testing\\-intern\\-crossing\\-infotech"
+        }
+      ],
+      "destination": "/pages/f1a1d882a486bc4be3c90869.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "associate\\-qa\\-sw\\-engineer\\-extreme\\-networks"
+        }
+      ],
+      "destination": "/pages/a4c568f06bf232f465221f00.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "intern"
+        }
+      ],
+      "destination": "/pages/6f043187477547c5e32ed038.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "associate\\-engineer"
+        }
+      ],
+      "destination": "/pages/90a5be8c8bdba5431a4e73db.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "software\\-engineer\\-c"
+        }
+      ],
+      "destination": "/pages/8abab852fdf68d107f6f9eef.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "software\\-engineer\\-3"
+        }
+      ],
+      "destination": "/pages/adb047055b96bf8c8d86e808.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "associate\\-analyst"
+        }
+      ],
+      "destination": "/pages/5b24c3017d1e7a400b772643.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "software\\-engineer\\-java"
+        }
+      ],
+      "destination": "/pages/4b5f06d5f9b5c6cfdeb394a8.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "associate\\-consultant\\-techno\\-functional\\-business\\-analyst"
+        }
+      ],
+      "destination": "/pages/a7c15c2b74e95ff403e0ef15.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "software\\-engineer\\-2"
+        }
+      ],
+      "destination": "/pages/a12294cd57f0ecb94f5982e6.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "associate\\-engineer\\-mechanical\\-design"
+        }
+      ],
+      "destination": "/pages/1ac469132b1a1dbb71ad30b4.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "sap\\-specialist"
+        }
+      ],
+      "destination": "/pages/d5659802e7cf338d9b31067d.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "research\\-software\\-intern"
+        }
+      ],
+      "destination": "/pages/9440c6f5f94caff0424464a1.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "ai\\-native\\-java\\-engineer\\-graduate\\-trainee"
+        }
+      ],
+      "destination": "/pages/3dd08d0ce21d4f08e1ab468d.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "software\\-development\\-engineer\\-i\\-sde\\-i"
+        }
+      ],
+      "destination": "/pages/6b24620667fc0e57def7d7a6.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "intern\\-software"
+        }
+      ],
+      "destination": "/pages/b78c327adff5bbe75bb0e15c.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "software\\-engineer"
+        }
+      ],
+      "destination": "/pages/a01357a7e5538a8ddb054f16.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "software\\-engineer\\-cloud\\-azure"
+        }
+      ],
+      "destination": "/pages/c34f2d525e55154c7b8c99a4.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "graduate\\-engineer\\-trainee\\-2"
+        }
+      ],
+      "destination": "/pages/9e6ff30f22a151d33974a47a.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "intern\\-bachelors\\-software\\-eng"
+        }
+      ],
+      "destination": "/pages/43a91b43d25a42988bdaaee7.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "java\\-software\\-engineer\\-intern"
+        }
+      ],
+      "destination": "/pages/3a69f829b4abae4c9e14eaca.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "graduate\\-engineer\\-trainee"
+        }
+      ],
+      "destination": "/pages/b00930ff08c6f8363fbdb6d2.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "java\\-j2ee\\-developer"
+        }
+      ],
+      "destination": "/pages/ec86054774e2f2e5ff566b1a.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "technical\\-support\\-engineer\\-associate"
+        }
+      ],
+      "destination": "/pages/112f4454e99153d877d7bb23.html"
+    },
+    {
+      "source": "/jobs/view/",
+      "has": [
+        {
+          "type": "query",
+          "key": "s",
+          "value": "ai\\-solutions\\-analyst\\-ai\\-engineer"
+        }
+      ],
+      "destination": "/pages/01a844b4b14d61bb03753e14.html"
+    }
+  ]
+}

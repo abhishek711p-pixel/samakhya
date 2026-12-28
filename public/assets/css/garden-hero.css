@@ -3,7 +3,7 @@ main > .hero{
  position:relative;isolation:isolate;overflow:hidden;
  min-height:clamp(560px,calc(100svh - 68px),850px);
  display:flex;flex-direction:column;justify-content:center;
- background:#f2e8d5 url('/assets/garden-atrium-hero.png') center center / cover no-repeat!important;
+ background:#f2e8d5 url('/assets/garden-atrium-hero.webp') center center / cover no-repeat!important;
  border:0!important
 }
 main > .hero::before,main > .hero::after{
@@ -57,7 +57,7 @@ main > .hero .hero-footer a,main > .hero .hero-footer button{
 @media(max-width:760px) and (prefers-reduced-motion:no-preference){
  main > .hero{background-position:right bottom!important}
  main > .hero::before{
-  display:block;background: url('/assets/garden-atrium-hero.png') right bottom / auto 56% no-repeat;
+  display:block;background: url('/assets/garden-atrium-hero.webp') right bottom / auto 56% no-repeat;
   mask-image:radial-gradient(ellipse 20% 10% at 96% 61%,#000 10%,transparent 75%);
   filter:url(#garden-wind)
  }
@@ -67,17 +67,17 @@ main > .hero .hero-footer a,main > .hero .hero-footer button{
 main > .hero{background:transparent!important}
 main > .hero .garden-backdrop{
  position:absolute;inset:0;z-index:-2;pointer-events:none;
- background:#f2e8d5 url('/assets/garden-atrium-hero.png') center center / cover no-repeat;
+ background:#f2e8d5 url('/assets/garden-atrium-hero.webp') center center / cover no-repeat;
  mask-image:linear-gradient(to bottom,#000 0%,#000 calc(100% - 100px),transparent 100%)
 }
 main > .hero::before{
- background:url('/assets/garden-atrium-hero.png') center center / cover no-repeat
+ background:url('/assets/garden-atrium-hero.webp') center center / cover no-repeat
 }
 main > .hero::after{mask-image:linear-gradient(to bottom,#000 0%,#000 82%,transparent 100%)}
 main > .hero .hero-footer{border-top:0!important}
 @media(max-width:760px){
  main > .hero{background:#f3e9d6!important}
- main > .hero .garden-backdrop{background:#f3e9d6 url('/assets/garden-atrium-hero.png') right bottom / auto 56% no-repeat;mask-image:none}
+ main > .hero .garden-backdrop{background:#f3e9d6 url('/assets/garden-atrium-hero.webp') right bottom / auto 56% no-repeat;mask-image:none}
  main > .hero::after{mask-image:none}
 }
 
